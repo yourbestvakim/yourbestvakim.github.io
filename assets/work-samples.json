@@ -1,0 +1,528 @@
+[
+  {
+    "n": 1,
+    "title": "Coaching quote graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-01.webp"
+  },
+  {
+    "n": 2,
+    "title": "AI feature announcement",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-02.webp"
+  },
+  {
+    "n": 3,
+    "title": "Terrarium workshop promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-03.webp"
+  },
+  {
+    "n": 4,
+    "title": "HEY YOU app promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-04.webp"
+  },
+  {
+    "n": 5,
+    "title": "Personal injury explainer reel",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-05.mp4",
+    "poster": "poster-05.webp"
+  },
+  {
+    "n": 6,
+    "title": "Captioned talking-head reel",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-06.mp4",
+    "poster": "poster-06.webp"
+  },
+  {
+    "n": 7,
+    "title": "Legal referral service reel",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-07.mp4",
+    "poster": "poster-07.webp"
+  },
+  {
+    "n": 8,
+    "title": "Motor vehicle accident explainer",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-08.mp4",
+    "poster": "poster-08.webp"
+  },
+  {
+    "n": 9,
+    "title": "Social Vantage Pro website homepage",
+    "kind": "image",
+    "cat": "web",
+    "file": "sample-09.webp"
+  },
+  {
+    "n": 10,
+    "title": "Social Vantage Pro website sections",
+    "kind": "image",
+    "cat": "web",
+    "file": "sample-10.webp"
+  },
+  {
+    "n": 11,
+    "title": "Venture capital research spreadsheet",
+    "kind": "image",
+    "cat": "lead",
+    "file": "sample-11.webp"
+  },
+  {
+    "n": 12,
+    "title": "Lead qualification workbook",
+    "kind": "image",
+    "cat": "lead",
+    "file": "sample-12.webp"
+  },
+  {
+    "n": 13,
+    "title": "LinkedIn prospect research",
+    "kind": "image",
+    "cat": "lead",
+    "file": "sample-13.webp"
+  },
+  {
+    "n": 14,
+    "title": "Contact database research",
+    "kind": "image",
+    "cat": "lead",
+    "file": "sample-14.webp"
+  },
+  {
+    "n": 15,
+    "title": "KARA marketing email template",
+    "kind": "image",
+    "cat": "email",
+    "file": "sample-15.webp"
+  },
+  {
+    "n": 16,
+    "title": "Coaching content graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-16.webp"
+  },
+  {
+    "n": 17,
+    "title": "Sales quote design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-17.webp"
+  },
+  {
+    "n": 18,
+    "title": "Website performance consultation ad",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-18.webp"
+  },
+  {
+    "n": 19,
+    "title": "Coaching carousel design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-19.webp"
+  },
+  {
+    "n": 20,
+    "title": "Sales prospecting quote",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-20.webp"
+  },
+  {
+    "n": 21,
+    "title": "Follow and engagement post",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-21.webp"
+  },
+  {
+    "n": 22,
+    "title": "Sales motivational graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-22.webp"
+  },
+  {
+    "n": 23,
+    "title": "Coaching promotional mockup",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-23.webp"
+  },
+  {
+    "n": 24,
+    "title": "Coaching question post",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-24.webp"
+  },
+  {
+    "n": 25,
+    "title": "Website consultation promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-25.webp"
+  },
+  {
+    "n": 26,
+    "title": "Website effectiveness campaign",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-26.webp"
+  },
+  {
+    "n": 27,
+    "title": "Mobile-friendly website promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-27.webp"
+  },
+  {
+    "n": 28,
+    "title": "Web design advice promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-28.webp"
+  },
+  {
+    "n": 29,
+    "title": "Sales strategy quote",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-29.webp"
+  },
+  {
+    "n": 30,
+    "title": "Success quote graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-30.webp"
+  },
+  {
+    "n": 31,
+    "title": "Sales motivation post",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-31.webp"
+  },
+  {
+    "n": 32,
+    "title": "Sales problem-solving quote",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-32.webp"
+  },
+  {
+    "n": 33,
+    "title": "Website evaluation promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-33.webp"
+  },
+  {
+    "n": 34,
+    "title": "Website performance ad",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-34.webp"
+  },
+  {
+    "n": 35,
+    "title": "Affordable website consultation ad",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-35.webp"
+  },
+  {
+    "n": 36,
+    "title": "Website troubleshooting campaign",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-36.webp"
+  },
+  {
+    "n": 37,
+    "title": "Property listing graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-37.webp"
+  },
+  {
+    "n": 38,
+    "title": "French client testimonial design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-38.webp"
+  },
+  {
+    "n": 39,
+    "title": "French real estate testimonial",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-39.webp"
+  },
+  {
+    "n": 40,
+    "title": "Mobile app promotional mockup",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-40.webp"
+  },
+  {
+    "n": 41,
+    "title": "Miami destination graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-41.webp"
+  },
+  {
+    "n": 42,
+    "title": "Real estate client review design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-42.webp"
+  },
+  {
+    "n": 43,
+    "title": "Property testimonial graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-43.webp"
+  },
+  {
+    "n": 44,
+    "title": "Just sold property announcement",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-44.webp"
+  },
+  {
+    "n": 45,
+    "title": "One to One book promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-45.webp"
+  },
+  {
+    "n": 46,
+    "title": "NYC city lifestyle graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-46.webp"
+  },
+  {
+    "n": 47,
+    "title": "Gaming community graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-47.webp"
+  },
+  {
+    "n": 48,
+    "title": "Property investment content graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-48.webp"
+  },
+  {
+    "n": 49,
+    "title": "Beauty brand sales announcement",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-49.webp"
+  },
+  {
+    "n": 50,
+    "title": "Holiday cosmetic promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-50.webp"
+  },
+  {
+    "n": 51,
+    "title": "Seasonal beauty graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-51.webp"
+  },
+  {
+    "n": 52,
+    "title": "Skincare product promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-52.webp"
+  },
+  {
+    "n": 53,
+    "title": "New Year haircare campaign",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-53.webp"
+  },
+  {
+    "n": 54,
+    "title": "Beauty educational graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-54.webp"
+  },
+  {
+    "n": 55,
+    "title": "Nail care tips graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-55.webp"
+  },
+  {
+    "n": 56,
+    "title": "Body care product graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-56.webp"
+  },
+  {
+    "n": 57,
+    "title": "Book launch promotional design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-57.webp"
+  },
+  {
+    "n": 58,
+    "title": "Book cover mockup",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-58.webp"
+  },
+  {
+    "n": 59,
+    "title": "One to One book cover",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-59.webp"
+  },
+  {
+    "n": 60,
+    "title": "Freedom-based business coaching graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-60.webp"
+  },
+  {
+    "n": 61,
+    "title": "Coaching session announcement",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-61.webp"
+  },
+  {
+    "n": 62,
+    "title": "Coaching video-frame design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-62.webp"
+  },
+  {
+    "n": 63,
+    "title": "Business coaching promotion",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-63.webp"
+  },
+  {
+    "n": 64,
+    "title": "Coaching banner design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-64.webp"
+  },
+  {
+    "n": 65,
+    "title": "Coaching brand collage",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-65.webp"
+  },
+  {
+    "n": 66,
+    "title": "Gemma Went banner design",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-66.webp"
+  },
+  {
+    "n": 67,
+    "title": "Virtual assistant summit announcement",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-67.webp"
+  },
+  {
+    "n": 68,
+    "title": "Virtual assistant micro summit speaker graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-68.webp"
+  },
+  {
+    "n": 69,
+    "title": "Micro summit promotional graphic",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-69.webp"
+  },
+  {
+    "n": 70,
+    "title": "Virtual assistant summit campaign",
+    "kind": "image",
+    "cat": "graphics",
+    "file": "sample-70.webp"
+  },
+  {
+    "n": 71,
+    "title": "Leadership podcast reel",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-71.mp4",
+    "poster": "poster-71.webp"
+  },
+  {
+    "n": 72,
+    "title": "Health podcast video edit",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-72.mp4",
+    "poster": "poster-72.webp"
+  },
+  {
+    "n": 73,
+    "title": "Captioned interview video edit",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-73.mp4",
+    "poster": "poster-73.webp"
+  },
+  {
+    "n": 74,
+    "title": "Leadership podcast highlight",
+    "kind": "video",
+    "cat": "video",
+    "file": "video-74.mp4",
+    "poster": "poster-74.webp"
+  }
+]
